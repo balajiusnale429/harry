@@ -5,3 +5,7 @@ sdfjsdnfjkjsd
 total 1
 -rw-r--r-- 1 balajiusnale 197121 120 Jun 26 00:03 ram.txt
 -rw-r--r-- 1 balajiusnale 197121   0 Jun 25 23:44 ter.txt
+total 2
+-rw-r--r-- 1 balajiusnale 197121   0 Jun 25 23:44 ter.txt
+-rw-r--r-- 1 balajiusnale 197121   4 Jun 26 00:19 text.txt
+-rw-r--r-- 1 balajiusnale 197121 250 Jun 26 00:23 ram.txt
