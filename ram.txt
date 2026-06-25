@@ -1,4 +1,5 @@
-total 0
+codfjkdjfsdjdfjhsdhjfh
+sdfjsdnfjkjsd
 -rw-r--r-- 1 balajiusnale 197121 0 Jun 25 23:44 ter.txt
 -rw-r--r-- 1 balajiusnale 197121 0 Jun 26 00:03 ram.txt
 total 1
